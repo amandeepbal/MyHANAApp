@@ -1,0 +1,32 @@
+Starting CAP Project Generator...
+Using @sap/cds-dk [9.4.3] from [/usr/local/lib/node_modules/@sap/cds-dk]
+Using @sap/generator-cap-project [2.0.2] from [/usr/local/lib/node_modules/@sap/generator-cap-project]
+Using root path [/Users/abal/projects]
+
+Creating project with hana, mta, nodejs, pipeline
+Done creating project MyHANAApp
+
+
+
+find samples on https://github.com/capire/samples
+learn about next steps at https://cap.cloud.sap
+
+run npm update --package-lock-only to freeze dependencies
+for information on project "Piper" and its pipelines see https://www.project-piper.io/
+
+Installing dependencies...
+
+Error while installing dependencies:
+Command failed: npm install
+npm error code EACCES
+npm error syscall open
+npm error path /Users/abal/.npm/_cacache/index-v5/d2/ad/229e4cb8082333f9c0d67ee12b145478c6f301506eac3929c3a5aaedb9f3
+npm error errno EACCES
+npm error
+npm error Your cache folder contains root-owned files, due to a bug in
+npm error previous versions of npm which has since been addressed.
+npm error
+npm error To permanently fix this problem, please run:
+npm error   sudo chown -R 501:20 "/Users/abal/.npm"
+npm error A complete log of this run can be found in: /Users/abal/.npm/_logs/2025-11-28T17_05_33_749Z-debug-0.log
+
